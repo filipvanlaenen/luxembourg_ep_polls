@@ -5,8 +5,8 @@ The table below lists the most recent polls (less than 90 days old) registered a
 | Period     | Polling firm/Commissioner(s) | DL | DG | PPLU | VOLT | LSAP | DP | CSV | ADR | DK | DEM | FOKUS | KPL | LF | PID |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
-| N/A | [Poll Average](average.html) | 5–7% <br> 0 | 8–11% <br> 0–1 | 3–5% <br> 0 | 0–1% <br> 0 | 19–23% <br> 1–2 | 20–23% <br> 1–2 | 20–24% <br> 1–2 | 10–13% <br> 1 | 0–1% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | 0% <br> 0 | 2–3% <br> 0 | N/A <br> N/A |
-| [13–24 April 2026](2026-04-24-ILRES.html) | ILRES <br> Luxemburger Wort and RTL | 5–7% <br> 0 | 8–11% <br> 0–1 | 3–5% <br> 0 | 0–1% <br> 0 | 19–23% <br> 1–2 | 20–23% <br> 1–2 | 20–24% <br> 1–2 | 10–13% <br> 1 | 0–1% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | 0–1% <br> 0 | 2–3% <br> 0 | N/A <br> N/A |
+| N/A | [Poll Average](average.html) | 5–7% <br> 0 | 9–12% <br> 0–1 | 3–5% <br> 0 | 0–1% <br> 0 | 16–20% <br> 1 | 20–24% <br> 1–2 | 21–25% <br> 1–2 | 11–14% <br> 1 | 0–1% <br> 0 | N/A <br> N/A | 2–4% <br> 0 | 0–1% <br> 0 | 1–2% <br> 0 | N/A <br> N/A |
+| [22 September–2 October 2026](2026-10-02-ILRES.html) | ILRES <br> Luxemburger Wort and RTL | 5–7% <br> 0 | 9–11% <br> 0–1 | 3–5% <br> 0 | 0–1% <br> 0 | 17–20% <br> 1 | 20–24% <br> 1–2 | 21–25% <br> 1–2 | 11–14% <br> 1 | 0–1% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | 0–1% <br> 0 | 1–2% <br> 0 | N/A <br> N/A |
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
 
 Only polls for which at least the sample size has been published are included in the table above.
